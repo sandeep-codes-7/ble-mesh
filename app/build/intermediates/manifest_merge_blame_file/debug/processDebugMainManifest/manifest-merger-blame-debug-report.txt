@@ -1,0 +1,233 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.meshlink.app"
+4    android:versionCode="1"
+5    android:versionName="0.1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="26"
+9        android:targetSdkVersion="35" />
+10
+11    <uses-feature
+11-->C:\Users\YOGA\Desktop\git_projects\ble-mesh\app\src\main\AndroidManifest.xml:4:5-6:35
+12        android:name="android.hardware.bluetooth_le"
+12-->C:\Users\YOGA\Desktop\git_projects\ble-mesh\app\src\main\AndroidManifest.xml:5:9-53
+13        android:required="true" />
+13-->C:\Users\YOGA\Desktop\git_projects\ble-mesh\app\src\main\AndroidManifest.xml:6:9-32
+14
+15    <!-- Android 12+ (API 31+) Bluetooth permissions -->
+16    <uses-permission
+16-->C:\Users\YOGA\Desktop\git_projects\ble-mesh\app\src\main\AndroidManifest.xml:9:5-11:58
+17        android:name="android.permission.BLUETOOTH_SCAN"
+17-->C:\Users\YOGA\Desktop\git_projects\ble-mesh\app\src\main\AndroidManifest.xml:10:9-57
+18        android:usesPermissionFlags="neverForLocation" />
+18-->C:\Users\YOGA\Desktop\git_projects\ble-mesh\app\src\main\AndroidManifest.xml:11:9-55
+19    <uses-permission android:name="android.permission.BLUETOOTH_ADVERTISE" />
+19-->C:\Users\YOGA\Desktop\git_projects\ble-mesh\app\src\main\AndroidManifest.xml:12:5-78
+19-->C:\Users\YOGA\Desktop\git_projects\ble-mesh\app\src\main\AndroidManifest.xml:12:22-75
+20    <uses-permission android:name="android.permission.BLUETOOTH_CONNECT" />
+20-->C:\Users\YOGA\Desktop\git_projects\ble-mesh\app\src\main\AndroidManifest.xml:13:5-76
+20-->C:\Users\YOGA\Desktop\git_projects\ble-mesh\app\src\main\AndroidManifest.xml:13:22-73
+21
+22    <!-- Legacy Bluetooth permissions for Android 8 - 11 (API 26 - 30) -->
+23    <uses-permission
+23-->C:\Users\YOGA\Desktop\git_projects\ble-mesh\app\src\main\AndroidManifest.xml:16:5-18:38
+24        android:name="android.permission.BLUETOOTH"
+24-->C:\Users\YOGA\Desktop\git_projects\ble-mesh\app\src\main\AndroidManifest.xml:17:9-52
+25        android:maxSdkVersion="30" />
+25-->C:\Users\YOGA\Desktop\git_projects\ble-mesh\app\src\main\AndroidManifest.xml:18:9-35
+26    <uses-permission
+26-->C:\Users\YOGA\Desktop\git_projects\ble-mesh\app\src\main\AndroidManifest.xml:19:5-21:38
+27        android:name="android.permission.BLUETOOTH_ADMIN"
+27-->C:\Users\YOGA\Desktop\git_projects\ble-mesh\app\src\main\AndroidManifest.xml:20:9-58
+28        android:maxSdkVersion="30" />
+28-->C:\Users\YOGA\Desktop\git_projects\ble-mesh\app\src\main\AndroidManifest.xml:21:9-35
+29
+30    <!-- Location coordinates for SOS User Profile (and legacy BLE scan on API <= 30) -->
+31    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+31-->C:\Users\YOGA\Desktop\git_projects\ble-mesh\app\src\main\AndroidManifest.xml:24:5-79
+31-->C:\Users\YOGA\Desktop\git_projects\ble-mesh\app\src\main\AndroidManifest.xml:24:22-76
+32    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+32-->C:\Users\YOGA\Desktop\git_projects\ble-mesh\app\src\main\AndroidManifest.xml:25:5-81
+32-->C:\Users\YOGA\Desktop\git_projects\ble-mesh\app\src\main\AndroidManifest.xml:25:22-78
+33
+34    <!-- Foreground service & always-on offline push wake -->
+35    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+35-->C:\Users\YOGA\Desktop\git_projects\ble-mesh\app\src\main\AndroidManifest.xml:28:5-77
+35-->C:\Users\YOGA\Desktop\git_projects\ble-mesh\app\src\main\AndroidManifest.xml:28:22-74
+36    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_CONNECTED_DEVICE" />
+36-->C:\Users\YOGA\Desktop\git_projects\ble-mesh\app\src\main\AndroidManifest.xml:29:5-94
+36-->C:\Users\YOGA\Desktop\git_projects\ble-mesh\app\src\main\AndroidManifest.xml:29:22-91
+37    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+37-->C:\Users\YOGA\Desktop\git_projects\ble-mesh\app\src\main\AndroidManifest.xml:30:5-77
+37-->C:\Users\YOGA\Desktop\git_projects\ble-mesh\app\src\main\AndroidManifest.xml:30:22-74
+38    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+38-->C:\Users\YOGA\Desktop\git_projects\ble-mesh\app\src\main\AndroidManifest.xml:31:5-81
+38-->C:\Users\YOGA\Desktop\git_projects\ble-mesh\app\src\main\AndroidManifest.xml:31:22-78
+39    <uses-permission android:name="android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS" />
+39-->C:\Users\YOGA\Desktop\git_projects\ble-mesh\app\src\main\AndroidManifest.xml:32:5-95
+39-->C:\Users\YOGA\Desktop\git_projects\ble-mesh\app\src\main\AndroidManifest.xml:32:22-92
+40
+41    <permission
+41-->[androidx.core:core:1.15.0] C:\Users\YOGA\.gradle\caches\8.12\transforms\361cb5d73b1dab3d55f508b8e362d0d2\transformed\core-1.15.0\AndroidManifest.xml:22:5-24:47
+42        android:name="com.meshlink.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+42-->[androidx.core:core:1.15.0] C:\Users\YOGA\.gradle\caches\8.12\transforms\361cb5d73b1dab3d55f508b8e362d0d2\transformed\core-1.15.0\AndroidManifest.xml:23:9-81
+43        android:protectionLevel="signature" />
+43-->[androidx.core:core:1.15.0] C:\Users\YOGA\.gradle\caches\8.12\transforms\361cb5d73b1dab3d55f508b8e362d0d2\transformed\core-1.15.0\AndroidManifest.xml:24:9-44
+44
+45    <uses-permission android:name="com.meshlink.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+45-->[androidx.core:core:1.15.0] C:\Users\YOGA\.gradle\caches\8.12\transforms\361cb5d73b1dab3d55f508b8e362d0d2\transformed\core-1.15.0\AndroidManifest.xml:26:5-97
+45-->[androidx.core:core:1.15.0] C:\Users\YOGA\.gradle\caches\8.12\transforms\361cb5d73b1dab3d55f508b8e362d0d2\transformed\core-1.15.0\AndroidManifest.xml:26:22-94
+46
+47    <application
+47-->C:\Users\YOGA\Desktop\git_projects\ble-mesh\app\src\main\AndroidManifest.xml:34:5-70:19
+48        android:name="com.meshlink.app.MeshLinkApplication"
+48-->C:\Users\YOGA\Desktop\git_projects\ble-mesh\app\src\main\AndroidManifest.xml:35:9-44
+49        android:allowBackup="false"
+49-->C:\Users\YOGA\Desktop\git_projects\ble-mesh\app\src\main\AndroidManifest.xml:36:9-36
+50        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+50-->[androidx.core:core:1.15.0] C:\Users\YOGA\.gradle\caches\8.12\transforms\361cb5d73b1dab3d55f508b8e362d0d2\transformed\core-1.15.0\AndroidManifest.xml:28:18-86
+51        android:debuggable="true"
+52        android:extractNativeLibs="false"
+53        android:label="MeshLink SOS"
+53-->C:\Users\YOGA\Desktop\git_projects\ble-mesh\app\src\main\AndroidManifest.xml:37:9-37
+54        android:supportsRtl="true"
+54-->C:\Users\YOGA\Desktop\git_projects\ble-mesh\app\src\main\AndroidManifest.xml:38:9-35
+55        android:theme="@android:style/Theme.Material.NoActionBar" >
+55-->C:\Users\YOGA\Desktop\git_projects\ble-mesh\app\src\main\AndroidManifest.xml:39:9-66
+56        <activity
+56-->C:\Users\YOGA\Desktop\git_projects\ble-mesh\app\src\main\AndroidManifest.xml:41:9-49:20
+57            android:name="com.meshlink.app.MainActivity"
+57-->C:\Users\YOGA\Desktop\git_projects\ble-mesh\app\src\main\AndroidManifest.xml:42:13-41
+58            android:exported="true"
+58-->C:\Users\YOGA\Desktop\git_projects\ble-mesh\app\src\main\AndroidManifest.xml:43:13-36
+59            android:windowSoftInputMode="adjustResize" >
+59-->C:\Users\YOGA\Desktop\git_projects\ble-mesh\app\src\main\AndroidManifest.xml:44:13-55
+60            <intent-filter>
+60-->C:\Users\YOGA\Desktop\git_projects\ble-mesh\app\src\main\AndroidManifest.xml:45:13-48:29
+61                <action android:name="android.intent.action.MAIN" />
+61-->C:\Users\YOGA\Desktop\git_projects\ble-mesh\app\src\main\AndroidManifest.xml:46:17-69
+61-->C:\Users\YOGA\Desktop\git_projects\ble-mesh\app\src\main\AndroidManifest.xml:46:25-66
+62
+63                <category android:name="android.intent.category.LAUNCHER" />
+63-->C:\Users\YOGA\Desktop\git_projects\ble-mesh\app\src\main\AndroidManifest.xml:47:17-77
+63-->C:\Users\YOGA\Desktop\git_projects\ble-mesh\app\src\main\AndroidManifest.xml:47:27-74
+64            </intent-filter>
+65        </activity>
+66
+67        <service
+67-->C:\Users\YOGA\Desktop\git_projects\ble-mesh\app\src\main\AndroidManifest.xml:51:9-54:63
+68            android:name="com.meshlink.app.mesh.service.BleMeshService"
+68-->C:\Users\YOGA\Desktop\git_projects\ble-mesh\app\src\main\AndroidManifest.xml:52:13-56
+69            android:exported="false"
+69-->C:\Users\YOGA\Desktop\git_projects\ble-mesh\app\src\main\AndroidManifest.xml:53:13-37
+70            android:foregroundServiceType="connectedDevice" />
+70-->C:\Users\YOGA\Desktop\git_projects\ble-mesh\app\src\main\AndroidManifest.xml:54:13-60
+71
+72        <!-- Wakes the app when Android's hardware BLE scanner spots a nearby SOS node -->
+73        <receiver
+73-->C:\Users\YOGA\Desktop\git_projects\ble-mesh\app\src\main\AndroidManifest.xml:57:9-59:40
+74            android:name="com.meshlink.app.mesh.receiver.BleWakeReceiver"
+74-->C:\Users\YOGA\Desktop\git_projects\ble-mesh\app\src\main\AndroidManifest.xml:58:13-58
+75            android:exported="false" />
+75-->C:\Users\YOGA\Desktop\git_projects\ble-mesh\app\src\main\AndroidManifest.xml:59:13-37
+76
+77        <!-- Restarts offline BLE SOS listening automatically after phone reboot -->
+78        <receiver
+78-->C:\Users\YOGA\Desktop\git_projects\ble-mesh\app\src\main\AndroidManifest.xml:62:9-68:20
+79            android:name="com.meshlink.app.mesh.receiver.BootReceiver"
+79-->C:\Users\YOGA\Desktop\git_projects\ble-mesh\app\src\main\AndroidManifest.xml:63:13-55
+80            android:exported="true" >
+80-->C:\Users\YOGA\Desktop\git_projects\ble-mesh\app\src\main\AndroidManifest.xml:64:13-36
+81            <intent-filter>
+81-->C:\Users\YOGA\Desktop\git_projects\ble-mesh\app\src\main\AndroidManifest.xml:65:13-67:29
+82                <action android:name="android.intent.action.BOOT_COMPLETED" />
+82-->C:\Users\YOGA\Desktop\git_projects\ble-mesh\app\src\main\AndroidManifest.xml:66:17-79
+82-->C:\Users\YOGA\Desktop\git_projects\ble-mesh\app\src\main\AndroidManifest.xml:66:25-76
+83            </intent-filter>
+84        </receiver>
+85
+86        <provider
+86-->[androidx.emoji2:emoji2:1.3.0] C:\Users\YOGA\.gradle\caches\8.12\transforms\6d79c76999d9c23ce18aa846ef0f20bb\transformed\emoji2-1.3.0\AndroidManifest.xml:24:9-32:20
+87            android:name="androidx.startup.InitializationProvider"
+87-->[androidx.emoji2:emoji2:1.3.0] C:\Users\YOGA\.gradle\caches\8.12\transforms\6d79c76999d9c23ce18aa846ef0f20bb\transformed\emoji2-1.3.0\AndroidManifest.xml:25:13-67
+88            android:authorities="com.meshlink.app.androidx-startup"
+88-->[androidx.emoji2:emoji2:1.3.0] C:\Users\YOGA\.gradle\caches\8.12\transforms\6d79c76999d9c23ce18aa846ef0f20bb\transformed\emoji2-1.3.0\AndroidManifest.xml:26:13-68
+89            android:exported="false" >
+89-->[androidx.emoji2:emoji2:1.3.0] C:\Users\YOGA\.gradle\caches\8.12\transforms\6d79c76999d9c23ce18aa846ef0f20bb\transformed\emoji2-1.3.0\AndroidManifest.xml:27:13-37
+90            <meta-data
+90-->[androidx.emoji2:emoji2:1.3.0] C:\Users\YOGA\.gradle\caches\8.12\transforms\6d79c76999d9c23ce18aa846ef0f20bb\transformed\emoji2-1.3.0\AndroidManifest.xml:29:13-31:52
+91                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+91-->[androidx.emoji2:emoji2:1.3.0] C:\Users\YOGA\.gradle\caches\8.12\transforms\6d79c76999d9c23ce18aa846ef0f20bb\transformed\emoji2-1.3.0\AndroidManifest.xml:30:17-75
+92                android:value="androidx.startup" />
+92-->[androidx.emoji2:emoji2:1.3.0] C:\Users\YOGA\.gradle\caches\8.12\transforms\6d79c76999d9c23ce18aa846ef0f20bb\transformed\emoji2-1.3.0\AndroidManifest.xml:31:17-49
+93            <meta-data
+93-->[androidx.lifecycle:lifecycle-process:2.8.7] C:\Users\YOGA\.gradle\caches\8.12\transforms\05db1924c8397e25d5417b8af105348b\transformed\lifecycle-process-2.8.7\AndroidManifest.xml:29:13-31:52
+94                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+94-->[androidx.lifecycle:lifecycle-process:2.8.7] C:\Users\YOGA\.gradle\caches\8.12\transforms\05db1924c8397e25d5417b8af105348b\transformed\lifecycle-process-2.8.7\AndroidManifest.xml:30:17-78
+95                android:value="androidx.startup" />
+95-->[androidx.lifecycle:lifecycle-process:2.8.7] C:\Users\YOGA\.gradle\caches\8.12\transforms\05db1924c8397e25d5417b8af105348b\transformed\lifecycle-process-2.8.7\AndroidManifest.xml:31:17-49
+96            <meta-data
+96-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\YOGA\.gradle\caches\8.12\transforms\ac625fe0894510fe28dfb48f0d5c960b\transformed\profileinstaller-1.3.1\AndroidManifest.xml:29:13-31:52
+97                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+97-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\YOGA\.gradle\caches\8.12\transforms\ac625fe0894510fe28dfb48f0d5c960b\transformed\profileinstaller-1.3.1\AndroidManifest.xml:30:17-85
+98                android:value="androidx.startup" />
+98-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\YOGA\.gradle\caches\8.12\transforms\ac625fe0894510fe28dfb48f0d5c960b\transformed\profileinstaller-1.3.1\AndroidManifest.xml:31:17-49
+99        </provider>
+100
+101        <activity
+101-->[androidx.compose.ui:ui-tooling-android:1.7.5] C:\Users\YOGA\.gradle\caches\8.12\transforms\bea4f6973d78d260a20907e5fee88ccb\transformed\ui-tooling-release\AndroidManifest.xml:23:9-25:39
+102            android:name="androidx.compose.ui.tooling.PreviewActivity"
+102-->[androidx.compose.ui:ui-tooling-android:1.7.5] C:\Users\YOGA\.gradle\caches\8.12\transforms\bea4f6973d78d260a20907e5fee88ccb\transformed\ui-tooling-release\AndroidManifest.xml:24:13-71
+103            android:exported="true" />
+103-->[androidx.compose.ui:ui-tooling-android:1.7.5] C:\Users\YOGA\.gradle\caches\8.12\transforms\bea4f6973d78d260a20907e5fee88ccb\transformed\ui-tooling-release\AndroidManifest.xml:25:13-36
+104
+105        <service
+105-->[androidx.room:room-runtime:2.6.1] C:\Users\YOGA\.gradle\caches\8.12\transforms\a1abf381b1cd90504aa082ab0b1b16d2\transformed\room-runtime-2.6.1\AndroidManifest.xml:24:9-28:63
+106            android:name="androidx.room.MultiInstanceInvalidationService"
+106-->[androidx.room:room-runtime:2.6.1] C:\Users\YOGA\.gradle\caches\8.12\transforms\a1abf381b1cd90504aa082ab0b1b16d2\transformed\room-runtime-2.6.1\AndroidManifest.xml:25:13-74
+107            android:directBootAware="true"
+107-->[androidx.room:room-runtime:2.6.1] C:\Users\YOGA\.gradle\caches\8.12\transforms\a1abf381b1cd90504aa082ab0b1b16d2\transformed\room-runtime-2.6.1\AndroidManifest.xml:26:13-43
+108            android:exported="false" />
+108-->[androidx.room:room-runtime:2.6.1] C:\Users\YOGA\.gradle\caches\8.12\transforms\a1abf381b1cd90504aa082ab0b1b16d2\transformed\room-runtime-2.6.1\AndroidManifest.xml:27:13-37
+109
+110        <receiver
+110-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\YOGA\.gradle\caches\8.12\transforms\ac625fe0894510fe28dfb48f0d5c960b\transformed\profileinstaller-1.3.1\AndroidManifest.xml:34:9-52:20
+111            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+111-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\YOGA\.gradle\caches\8.12\transforms\ac625fe0894510fe28dfb48f0d5c960b\transformed\profileinstaller-1.3.1\AndroidManifest.xml:35:13-76
+112            android:directBootAware="false"
+112-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\YOGA\.gradle\caches\8.12\transforms\ac625fe0894510fe28dfb48f0d5c960b\transformed\profileinstaller-1.3.1\AndroidManifest.xml:36:13-44
+113            android:enabled="true"
+113-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\YOGA\.gradle\caches\8.12\transforms\ac625fe0894510fe28dfb48f0d5c960b\transformed\profileinstaller-1.3.1\AndroidManifest.xml:37:13-35
+114            android:exported="true"
+114-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\YOGA\.gradle\caches\8.12\transforms\ac625fe0894510fe28dfb48f0d5c960b\transformed\profileinstaller-1.3.1\AndroidManifest.xml:38:13-36
+115            android:permission="android.permission.DUMP" >
+115-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\YOGA\.gradle\caches\8.12\transforms\ac625fe0894510fe28dfb48f0d5c960b\transformed\profileinstaller-1.3.1\AndroidManifest.xml:39:13-57
+116            <intent-filter>
+116-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\YOGA\.gradle\caches\8.12\transforms\ac625fe0894510fe28dfb48f0d5c960b\transformed\profileinstaller-1.3.1\AndroidManifest.xml:40:13-42:29
+117                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+117-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\YOGA\.gradle\caches\8.12\transforms\ac625fe0894510fe28dfb48f0d5c960b\transformed\profileinstaller-1.3.1\AndroidManifest.xml:41:17-91
+117-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\YOGA\.gradle\caches\8.12\transforms\ac625fe0894510fe28dfb48f0d5c960b\transformed\profileinstaller-1.3.1\AndroidManifest.xml:41:25-88
+118            </intent-filter>
+119            <intent-filter>
+119-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\YOGA\.gradle\caches\8.12\transforms\ac625fe0894510fe28dfb48f0d5c960b\transformed\profileinstaller-1.3.1\AndroidManifest.xml:43:13-45:29
+120                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+120-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\YOGA\.gradle\caches\8.12\transforms\ac625fe0894510fe28dfb48f0d5c960b\transformed\profileinstaller-1.3.1\AndroidManifest.xml:44:17-85
+120-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\YOGA\.gradle\caches\8.12\transforms\ac625fe0894510fe28dfb48f0d5c960b\transformed\profileinstaller-1.3.1\AndroidManifest.xml:44:25-82
+121            </intent-filter>
+122            <intent-filter>
+122-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\YOGA\.gradle\caches\8.12\transforms\ac625fe0894510fe28dfb48f0d5c960b\transformed\profileinstaller-1.3.1\AndroidManifest.xml:46:13-48:29
+123                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+123-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\YOGA\.gradle\caches\8.12\transforms\ac625fe0894510fe28dfb48f0d5c960b\transformed\profileinstaller-1.3.1\AndroidManifest.xml:47:17-88
+123-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\YOGA\.gradle\caches\8.12\transforms\ac625fe0894510fe28dfb48f0d5c960b\transformed\profileinstaller-1.3.1\AndroidManifest.xml:47:25-85
+124            </intent-filter>
+125            <intent-filter>
+125-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\YOGA\.gradle\caches\8.12\transforms\ac625fe0894510fe28dfb48f0d5c960b\transformed\profileinstaller-1.3.1\AndroidManifest.xml:49:13-51:29
+126                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+126-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\YOGA\.gradle\caches\8.12\transforms\ac625fe0894510fe28dfb48f0d5c960b\transformed\profileinstaller-1.3.1\AndroidManifest.xml:50:17-95
+126-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\YOGA\.gradle\caches\8.12\transforms\ac625fe0894510fe28dfb48f0d5c960b\transformed\profileinstaller-1.3.1\AndroidManifest.xml:50:25-92
+127            </intent-filter>
+128        </receiver>
+129    </application>
+130
+131</manifest>
